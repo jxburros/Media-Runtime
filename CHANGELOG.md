@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.1.1 — 2026-12-20
+
+Document admission, worker capacity, durable media recipes and output verification checks.
+
 ## 1.1.0 — 2026-11-04
 
 Complete native worker acceptance with real tiny-weight reference, owned and native

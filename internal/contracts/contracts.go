@@ -16,7 +16,7 @@ import (
 	"github.com/jxburros/media-runtime/internal/jsonv"
 )
 
-const VERSION = "1.1.0"
+const VERSION = "1.1.1"
 
 var PROTOCOLS = []string{"media-worker/1.0", "media-worker/1.1", "media-worker/1.2", "media-worker/1.3", "media-worker/1.4"}
 var PROTOCOL = PROTOCOLS[len(PROTOCOLS)-1]
